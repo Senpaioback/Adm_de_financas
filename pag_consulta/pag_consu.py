@@ -3,8 +3,6 @@ from pathlib import Path
 
 ARQUIVO = Path(__file__).resolve().parent.parent / "produtos_loja.csv"
 
-# opção do menu -> (rótulo, nome da coluna no CSV)
-# Ajuste os nomes das colunas para os do seu arquivo
 CAMPOS = {
     "2": ("Preço", "preco_unitario"),
     "3": ("Data de entrada", "data_entrada"),
