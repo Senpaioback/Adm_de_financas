@@ -1,5 +1,5 @@
 id,produto,categoria,estoque,preco_unitario,data_entrada,data_saida
-101,Mouse Sem Fio Logitech,Periféricos,25,129.9,2026-11-10,
+101,Mouse Sem Fio Logitech,Periféricos,30,129.9,2026-11-10,
 102,Teclado Mecânico RGB,Periféricos,15,289.9,2026-11-12,
 103,Headset Gamer USB,Áudio,18,199.5,2026-11-15,
 104,Monitor LED 24 Polegadas,Monitores,8,699.0,2026-11-18,
